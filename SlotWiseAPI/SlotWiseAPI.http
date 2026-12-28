@@ -1,0 +1,6 @@
+@SlotWiseAPI_HostAddress = http://localhost:5044
+
+GET {{SlotWiseAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

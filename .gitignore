@@ -1,0 +1,26 @@
+
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+**/appsettings.Development.json
+
+# Node / React
+**/node_modules/
+**/dist/
+**/build/
+**/.env
+**/.env.*
+
+# Allow example environment files
+!**/.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
